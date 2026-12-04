@@ -4,7 +4,7 @@
 
 ORDORA is a React + TypeScript + Vite frontend prototype designed to help garment manufacturers evaluate incoming buyer inquiries across profitability, knit-line capacity, material readiness, and delivery schedule feasibility before making commitment decisions.
 
-#Prototype Website Link: https://ordora-ai-liart.vercel.app
+# Prototype Website Link: https://ordora-ai-liart.vercel.app
 
 ## Core Modules
 
